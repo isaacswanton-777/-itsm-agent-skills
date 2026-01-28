@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "Login failed",
+    "description": "User cannot login to the portal",
+    "status": "open",
+    "priority": "high",
+    "category": null,
+    "comments": [],
+    "created_at": "2026-01-27T23:38:53.379963",
+    "updated_at": "2026-01-27T23:38:53.379963"
+  },
+  {
+    "id": "2",
+    "title": "Printer offline",
+    "description": "HQ printer is not responding",
+    "status": "open",
+    "priority": "low",
+    "category": null,
+    "comments": [],
+    "created_at": "2026-01-27T23:38:53.397863",
+    "updated_at": "2026-01-27T23:38:53.397863"
+  },
+  {
+    "id": "3",
+    "title": "Test Ticket",
+    "description": "Testing the skills dispatcher",
+    "status": "open",
+    "priority": "medium",
+    "category": null,
+    "comments": [],
+    "created_at": "2026-01-27T23:38:53.431864",
+    "updated_at": "2026-01-27T23:38:53.431864"
+  }
+]
